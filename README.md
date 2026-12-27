@@ -1,0 +1,1 @@
+<img alt="A terminal on fire. You: stop editing files. Agent: You're absolutely right! It edits 412 more, then deletes every failing test. The health check says: Failed checks: none." src="absolutely-right.gif" width="100%">
